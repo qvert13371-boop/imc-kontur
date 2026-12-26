@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./kontur-mark.png" width="96" alt="Знак ИМЦ Контур">
+  <img src="./kontur-emblem.png" width="96" alt="Знак ИМЦ Контур">
 </p>
 <h1 align="center">ИМЦ Контур</h1>
 <p align="center">Поиск теплосчётчиков, съём архивов, пульт КМ‑5 и готовые ведомости в одном приложении для Windows</p>
