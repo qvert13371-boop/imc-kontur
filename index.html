@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Скачать ИМЦ Контур для Windows. Съём показаний теплосчётчиков, работа с архивами и экспорт ведомостей.">
+  <meta name="theme-color" content="#0d2441">
+  <title>ИМЦ Контур — Скачать для Windows</title>
+  <link rel="icon" href="imc-logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="downloads.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" aria-label="ИМЦ Контур, на главную">
+        <img src="imc-logo.png" alt="" width="39" height="39">
+        <span>ИМЦ Контур</span>
+      </a>
+      <nav aria-label="Разделы сайта">
+        <a href="#download">Загрузка</a>
+        <a href="#install">Установка</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <p class="platform">Для Windows</p>
+          <h1 id="title">ИМЦ Контур</h1>
+          <p class="intro-description">Снятие показаний теплосчётчиков и подготовка ведомостей.</p>
+          <a class="button button-main" href="IMC-Kontur-0.9.45-field.zip" download>
+            <span class="download-symbol" aria-hidden="true"></span> Скачать 0.9.45
+          </a>
+          <p class="release-meta">ZIP · 156 КБ · 32-разрядная сборка</p>
+        </div>
+        <figure class="preview">
+          <img src="app-preview.png" alt="Окно ИМЦ Контур с выбором прибора, контура и периода съёма" width="1110" height="765">
+          <figcaption>Интерфейс программы с тестовыми данными</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="download" aria-labelledby="download-title">
+        <div class="section-title">
+          <h2 id="download-title">Загрузка</h2>
+          <span class="version">0.9.45</span>
+        </div>
+        <article class="release">
+          <div class="release-body">
+            <div>
+              <h3>Снятие показаний</h3>
+              <p>Портативная сборка для коллег. Съём, просмотр архивов и сохранение ведомостей. Расчёт поправки исключён.</p>
+            </div>
+            <a class="button button-outline" href="IMC-Kontur-0.9.45-field.zip" download><span class="download-symbol" aria-hidden="true"></span> Скачать ZIP</a>
+          </div>
+          <details class="checksum">
+            <summary>Контрольная сумма SHA‑256</summary>
+            <div class="hash-row">
+              <code id="file-hash">6879921ccbeff2d3dddb65ab01482b24a5d6cdfbc5471dcdccb7c82b21de185a</code>
+              <button id="copy-hash" type="button" hidden>Скопировать</button>
+              <span class="copy-status" id="copy-status" role="status"></span>
+            </div>
+          </details>
+        </article>
+        <dl class="release-notes">
+          <div><dt>Почасовой съём</dt><dd>КМ‑5 и ТэРосс‑ТМ. Выбери день, чтобы получить ведомость по часам. Чтение проверено на тестовых ответах.</dd></div>
+          <div><dt>Ведомости</dt><dd>Просмотр в программе, автоматическое сохранение PDF и экспорт HTML.</dd></div>
+        </dl>
+      </section>
+      <section id="install" class="install" aria-labelledby="install-title">
+        <h2 id="install-title">Как запустить</h2>
+        <ol>
+          <li>Распакуй ZIP в отдельную папку.</li>
+          <li>Запусти <strong>ИМЦ Контур.exe</strong> из распакованной папки.</li>
+          <li>Подключи прибор, выбери его тип и COM‑порт.</li>
+        </ol>
+        <p>Ведомости сохраняются в одноимённую папку рядом с программой.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner"><span>ИМЦ Контур</span><a href="#main">К началу страницы</a></div>
+  </footer>
+</body>
+</html>
